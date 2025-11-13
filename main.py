@@ -5,3 +5,8 @@ greet("Ben")
 
 print("Hello, World!")
 print("No way")
+
+def routine():
+    print("Get up")
+    print("Eat breakfast")
+    print("Eat lunch")
