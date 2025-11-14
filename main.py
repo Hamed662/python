@@ -15,3 +15,18 @@ def routine():
     print("We will rock you")
 
 greet("Sarah")
+
+# this line of code prine Hello Sarah
+print("What is he waiting for?")
+
+
+
+
+
+
+
+
+
+
+
+print("I just bought 13 cardanos")
