@@ -13,3 +13,5 @@ def routine():
     print("Eat dinner")
     print("Saint Petersburg")
     print("We will rock you")
+
+greet("Sarah")
